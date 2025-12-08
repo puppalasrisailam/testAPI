@@ -1,0 +1,7 @@
+C:\Users\547199\source\repos\Test_Project_REST_API\Test_Project_REST_API\obj\Debug\net8.0\Test_Project_REST_API.csproj.AssemblyReference.cache
+C:\Users\547199\source\repos\Test_Project_REST_API\Test_Project_REST_API\obj\Debug\net8.0\Test_Project_REST_API.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\547199\source\repos\Test_Project_REST_API\Test_Project_REST_API\obj\Debug\net8.0\Test_Project_REST_API.AssemblyInfoInputs.cache
+C:\Users\547199\source\repos\Test_Project_REST_API\Test_Project_REST_API\obj\Debug\net8.0\Test_Project_REST_API.AssemblyInfo.cs
+C:\Users\547199\source\repos\Test_Project_REST_API\Test_Project_REST_API\obj\Debug\net8.0\Test_Project_REST_API.csproj.CoreCompileInputs.cache
+C:\Users\547199\source\repos\Test_Project_REST_API\Test_Project_REST_API\obj\Debug\net8.0\Test_Project_REST_API.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\547199\source\repos\Test_Project_REST_API\Test_Project_REST_API\obj\Debug\net8.0\Test_Project_REST_API.MvcApplicationPartsAssemblyInfo.cache

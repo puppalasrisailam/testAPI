@@ -1,0 +1,21 @@
+﻿{
+  "operations": [
+    {
+      "requestId": "REQ-1001",
+      "accountId": "ACC-12345",
+      "operation": "Add",
+      "phoneNumber": "+14155552671",
+      "timestamp": "2025-12-08T18:45:00Z",
+      "source": "CSX"
+    },
+    {
+      "requestId": "REQ-1002",
+      "accountId": "ACC-67890",
+      "operation": "Update",
+      "oldPhoneNumber": "+14155550000",
+      "phoneNumber": "+14155559999",
+      "timestamp": "2025-12-08T18:46:00Z",
+      "source": "CSX"
+    }
+  ]
+}
